@@ -1,0 +1,14 @@
+# Build output
+/.build/
+/dist/
+/.swiftpm/
+DerivedData/
+xcuserdata/
+
+# macOS and iCloud Drive leftovers
+.DS_Store
+*.icloud
+* 2.*
+
+# Local tooling
+/.superpowers/

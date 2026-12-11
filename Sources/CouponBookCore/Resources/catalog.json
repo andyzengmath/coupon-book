@@ -1,0 +1,3794 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "source": "北美信用卡指南",
+  "sourceURL": "https://www.uscreditcardguide.com/",
+  "cards": [
+    {
+      "id": "amex-platinum",
+      "name": "American Express Platinum Card®",
+      "shortName": "Amex Platinum",
+      "nameZh": "运通白金卡",
+      "issuer": "American Express",
+      "annualFee": 895,
+      "colorHex": "#B9BEC5",
+      "art": [
+        {
+          "id": "classic",
+          "name": "经典款（金属）",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000363_480x304_straight_noname.png"
+        },
+        {
+          "id": "mirror",
+          "name": "镜面款",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000364_480x304_straight_noname.png"
+        },
+        {
+          "id": "floral-kehinde-wiley",
+          "name": "花卉（Kehinde Wiley 艺术家款）",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000298_480x304_straight_noname.png"
+        },
+        {
+          "id": "abstract-julie-mehretu",
+          "name": "抽象（Julie Mehretu 艺术家款）",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000299_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-platinum/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "airline-fee",
+          "name": "航空杂费报销",
+          "nameEn": "Airline Fee Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Alaska",
+            "American",
+            "Delta",
+            "Hawaiian",
+            "JetBlue",
+            "Southwest",
+            "Spirit",
+            "United"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每年先选定一家航空公司，只报销行李、选座等杂费，不含机票；按日历年计"
+        },
+        {
+          "id": "lodging",
+          "name": "Lodging 报销（FHR / THC / Airbnb Luxe）",
+          "nameEn": "Lodging Credit",
+          "category": "hotel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Fine Hotels + Resorts",
+            "The Hotel Collection",
+            "Airbnb Luxe"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Amex Travel 预付预订；上下半年各 $300。2027.1.1 起要求至少住 2 晚（此前 FHR 1 晚即可，THC 需 2 晚）"
+        },
+        {
+          "id": "resy",
+          "name": "Resy 餐厅报销",
+          "nameEn": "Resy Credit",
+          "category": "dining",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Resy"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；在美国的 Resy 合作餐厅用餐（含 Resy 平台上的部分其他消费），每季度最高 $100"
+        },
+        {
+          "id": "uber-cash",
+          "name": "Uber Cash",
+          "nameEn": "Uber Cash",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 15,
+          "monthOverrides": {
+            "12": 35
+          },
+          "merchants": [
+            "Uber",
+            "Uber Eats"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "把白金卡绑定到 Uber 账户后每月发放 $15，12 月为 $35；限美国境内打车/外卖，当月不用即作废"
+        },
+        {
+          "id": "uber-one",
+          "name": "Uber One 会员报销",
+          "nameEn": "Uber One Credit",
+          "category": "membership",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Uber One"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用白金卡支付自动续费的 Uber One 会员，每个日历年最高 $120"
+        },
+        {
+          "id": "digital-entertainment",
+          "name": "数字娱乐报销",
+          "nameEn": "Digital Entertainment Credit",
+          "category": "entertainment",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 25,
+          "merchants": [
+            "YouTube Premium",
+            "YouTube TV",
+            "Disney+",
+            "Hulu",
+            "ESPN",
+            "Peacock",
+            "Paramount+",
+            "The New York Times",
+            "The Wall Street Journal"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；每月最高 $25，用于指定流媒体/新闻订阅"
+        },
+        {
+          "id": "lululemon",
+          "name": "lululemon 报销",
+          "nameEn": "lululemon Credit",
+          "category": "shopping",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 75,
+          "merchants": [
+            "lululemon"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国 lululemon 门店（不含奥莱）或 lululemon.com，每季度最高 $75"
+        },
+        {
+          "id": "walmart-plus",
+          "name": "Walmart+ 会员报销",
+          "nameEn": "Walmart+ Credit",
+          "category": "membership",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 12.95,
+          "merchants": [
+            "Walmart+"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用白金卡按月支付 Walmart+ 会员费，报销 $12.95 加税；年付和 Plus Up 不算"
+        },
+        {
+          "id": "clear-plus",
+          "name": "CLEAR Plus 报销",
+          "nameEn": "CLEAR Plus Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 219,
+          "merchants": [
+            "CLEAR Plus"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用白金卡支付 CLEAR Plus 会员，每个日历年最高 $219（指南写 $209，以运通官网 $219 为准）"
+        },
+        {
+          "id": "oura",
+          "name": "Oura Ring 报销",
+          "nameEn": "Oura Ring Credit",
+          "category": "fitness",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Oura"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；在 ouraring.com 购买 Oura Ring 戒指硬件，每个日历年最高 $200"
+        },
+        {
+          "id": "equinox",
+          "name": "Equinox 报销",
+          "nameEn": "Equinox Credit",
+          "category": "fitness",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Equinox",
+            "Equinox+"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；Equinox 健身房会员或 Equinox+ App 订阅，每个日历年最高 $300"
+        },
+        {
+          "id": "airbnb-experiences",
+          "name": "Airbnb Experiences 报销",
+          "nameEn": "Airbnb Experiences Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 250,
+          "merchants": [
+            "Airbnb Experiences"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "有前置条件：同一日历年内需先经 Amex Travel 预付一次住宿，才能报销 Airbnb Experiences（细则以官网为准）"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "Global Entry 每 4 年最高 $120；TSA PreCheck 每 4.5 年最高 $85"
+        }
+      ]
+    },
+    {
+      "id": "amex-gold",
+      "name": "American Express® Gold Card",
+      "shortName": "Amex Gold",
+      "nameZh": "运通金卡",
+      "issuer": "American Express",
+      "annualFee": 325,
+      "colorHex": "#C9A14A",
+      "art": [
+        {
+          "id": "gold",
+          "name": "金色",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000174_480x304_straight_noname.png"
+        },
+        {
+          "id": "rose-gold",
+          "name": "玫瑰金",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000257_480x304_straight_noname.png"
+        },
+        {
+          "id": "white-gold",
+          "name": "白金",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000362_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-premier-rewards-gold/",
+      "sourceUpdated": "2026.08",
+      "credits": [
+        {
+          "id": "uber-cash",
+          "name": "Uber Cash",
+          "nameEn": "Uber Cash",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Uber",
+            "Uber Eats"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "把卡绑定到 Uber 账户后每月发放，限美国境内打车/外卖；当月不用即作废"
+        },
+        {
+          "id": "dining",
+          "name": "餐饮报销",
+          "nameEn": "Dining Credit",
+          "category": "dining",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Grubhub",
+            "Seamless",
+            "The Cheesecake Factory",
+            "Five Guys",
+            "Buffalo Wild Wings",
+            "Wonder"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll，用本卡在合作商家结账；每月合计最高 $10，不可累积；商家名单以官网为准"
+        },
+        {
+          "id": "resy",
+          "name": "Resy 餐厅报销",
+          "nameEn": "Resy Credit",
+          "category": "dining",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Resy restaurants (U.S.)"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；在美国 Resy 合作餐厅直接刷本卡即可，不必经 Resy 订位；上下半年各 $50"
+        },
+        {
+          "id": "dunkin",
+          "name": "Dunkin' 报销",
+          "nameEn": "Dunkin' Credit",
+          "category": "dining",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 7,
+          "merchants": [
+            "Dunkin' (U.S.)"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll，在美国 Dunkin' 门店用本卡消费；每月最高 $7，过月作废"
+        }
+      ]
+    },
+    {
+      "id": "amex-green",
+      "name": "American Express® Classic Green Card",
+      "shortName": "Amex Green",
+      "nameZh": "运通绿卡",
+      "issuer": "American Express",
+      "annualFee": 150,
+      "colorHex": "#86A98C",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000274_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-green/",
+      "sourceUpdated": "2026.07",
+      "credits": [
+        {
+          "id": "clear-plus",
+          "name": "CLEAR Plus 报销",
+          "nameEn": "CLEAR Plus Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 219,
+          "merchants": [
+            "CLEAR Plus"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付自动续费的 CLEAR+ 会员，每个日历年最高 $219（全账户共用）；此卡已停止新申请"
+        }
+      ]
+    },
+    {
+      "id": "amex-business-platinum",
+      "name": "The Business Platinum Card® from American Express",
+      "shortName": "Amex Business Platinum",
+      "nameZh": "运通商业白金卡",
+      "issuer": "American Express",
+      "annualFee": 895,
+      "colorHex": "#A8ADB4",
+      "art": [
+        {
+          "id": "classic",
+          "name": "经典款",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000373_480x304_straight_noname.png"
+        },
+        {
+          "id": "mirror",
+          "name": "镜面款",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000374_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-business-platinum/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "FHR/THC 酒店报销",
+          "nameEn": "Hotel Credit",
+          "category": "hotel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "FHR",
+            "THC"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Amex Travel 预付预订；THC 需至少 2 晚，2027.1.1 起 FHR 也需至少 2 晚"
+        },
+        {
+          "id": "airline-fee",
+          "name": "航空杂费报销",
+          "nameEn": "Airline Fee Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Alaska",
+            "American",
+            "Delta",
+            "Hawaiian",
+            "JetBlue",
+            "Southwest",
+            "Spirit",
+            "United"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需先选定一家航空公司，仅报销行李等杂费，不含机票；主副卡共用额度"
+        },
+        {
+          "id": "hilton",
+          "name": "Hilton 报销",
+          "nameEn": "Hilton Credit",
+          "category": "hotel",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll（自动开通 Hilton for Business 账户）；直接在 Hilton 旗下酒店消费，礼卡不算"
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT Business 报销",
+          "nameEn": "ChatGPT Business Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "ChatGPT Business"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国境内订阅 ChatGPT Business（至少 2 人、自动续费），按日历年计"
+        },
+        {
+          "id": "dell",
+          "name": "Dell 报销",
+          "nameEn": "Dell Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "Dell"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国境内直接向 Dell 购买，每个日历年最高 $150"
+        },
+        {
+          "id": "dell-bonus",
+          "name": "Dell 额外报销",
+          "nameEn": "Dell Bonus Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 1000,
+          "merchants": [
+            "Dell"
+          ],
+          "enrollmentRequired": true,
+          "conditional": true,
+          "notes": "同一日历年在 Dell 累计消费满 $5,000 后，额外再报销最高 $1,000"
+        },
+        {
+          "id": "adobe",
+          "name": "Adobe 报销",
+          "nameEn": "Adobe Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 250,
+          "merchants": [
+            "Adobe"
+          ],
+          "enrollmentRequired": true,
+          "conditional": true,
+          "notes": "需 enroll；同一日历年直接在 Adobe 消费满 $600 后，报销最高 $250"
+        },
+        {
+          "id": "wireless",
+          "name": "无线话费报销",
+          "nameEn": "Wireless Credit",
+          "category": "other",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "U.S. wireless providers"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；直接向美国无线运营商付费；2027.2.17 起仅限指定商家"
+        },
+        {
+          "id": "indeed",
+          "name": "Indeed 报销",
+          "nameEn": "Indeed Credit",
+          "category": "other",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 90,
+          "merchants": [
+            "Indeed"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国境内 Indeed 招聘服务消费，每季度最高 $90，过季作废"
+        },
+        {
+          "id": "clear-plus",
+          "name": "CLEAR Plus 报销",
+          "nameEn": "CLEAR Plus Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 219,
+          "merchants": [
+            "CLEAR Plus"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付自动续费的 CLEAR Plus 会员，每个日历年最高 $219，不含税费"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "Global Entry 每 4 年最高 $120；TSA PreCheck 每 4.5 年最高 $85"
+        },
+        {
+          "id": "amex-travel-flight",
+          "name": "Amex Travel 机票报销",
+          "nameEn": "Amex Travel Online Flight Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 1200,
+          "merchants": [
+            "AmexTravel.com",
+            "Amex Travel App"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "上一日历年本卡消费满 $250,000 才解锁；次年在 Amex Travel 网站/App 订机票可分次抵扣"
+        },
+        {
+          "id": "one-ap",
+          "name": "One AP 费用报销",
+          "nameEn": "American Express One AP Fee Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 2400,
+          "merchants": [
+            "American Express One AP"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "上一日历年消费满 $250,000 才解锁；需另开 One AP 账户，次年抵扣平台月费和交易费"
+        }
+      ]
+    },
+    {
+      "id": "amex-business-gold",
+      "name": "American Express® Business Gold Card",
+      "shortName": "Amex Business Gold",
+      "nameZh": "运通商业金卡",
+      "issuer": "American Express",
+      "annualFee": 375,
+      "colorHex": "#B08D57",
+      "art": [
+        {
+          "id": "gold",
+          "name": "金色",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000256_480x304_straight_noname.png"
+        },
+        {
+          "id": "rose-gold",
+          "name": "玫瑰金",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000323_480x304_straight_noname.png"
+        },
+        {
+          "id": "white-gold",
+          "name": "白金",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000324_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-business-gold-rewards/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "business-flexible",
+          "name": "UPS/Grubhub/办公用品报销",
+          "nameEn": "Business Flexible Credit",
+          "category": "other",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 20,
+          "merchants": [
+            "UPS.com",
+            "Grubhub",
+            "U.S. office supply stores"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；每月合计最高 $20，当月作废；2026.10 起 UPS 取代 FedEx"
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT Business 报销",
+          "nameEn": "ChatGPT Business Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "ChatGPT Business"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国境内订阅 ChatGPT Business（至少 2 人），按日历年计"
+        },
+        {
+          "id": "squarespace",
+          "name": "Squarespace 报销",
+          "nameEn": "Squarespace Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "Squarespace"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；美国境内 Squarespace 建站/网店消费，每个日历年最高 $150"
+        },
+        {
+          "id": "walmart-plus",
+          "name": "Walmart+ 会员报销",
+          "nameEn": "Walmart+ Credit",
+          "category": "membership",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 12.95,
+          "merchants": [
+            "Walmart+"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡按月付 Walmart+ 会费，每月报销最高 $12.95 加税；年付会员和 Plus Ups 不适用"
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-cash-preferred",
+      "name": "Blue Cash Preferred® Card from American Express",
+      "shortName": "Amex BCP",
+      "nameZh": "运通 BCP 蓝色现金优选卡",
+      "issuer": "American Express",
+      "annualFee": 95,
+      "colorHex": "#5B9BD5",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000264_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/blue-cash-preferred/",
+      "sourceUpdated": "2026.08",
+      "credits": [
+        {
+          "id": "disney-streaming",
+          "name": "Disney 流媒体报销",
+          "nameEn": "Disney Streaming Credit",
+          "category": "entertainment",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DisneyPlus.com",
+            "Hulu.com",
+            "Stream.ESPN.com"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；在美国官网订阅 Disney+/Hulu/ESPN（含捆绑包）即返，无最低消费要求"
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-cash-everyday",
+      "name": "Blue Cash Everyday® Card from American Express",
+      "shortName": "Amex BCE",
+      "nameZh": "运通 BCE 蓝色现金日常卡",
+      "issuer": "American Express",
+      "annualFee": 0,
+      "colorHex": "#6CA0DC",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000305_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/blue-cash-everyday/",
+      "sourceUpdated": "2025.08",
+      "credits": [
+        {
+          "id": "disney-streaming",
+          "name": "Disney 流媒体报销",
+          "nameEn": "Disney Streaming Credit",
+          "category": "entertainment",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 7,
+          "merchants": [
+            "DisneyPlus.com",
+            "Hulu.com",
+            "Stream.ESPN.com"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需 enroll；在美国官网订阅 Disney+/Hulu/ESPN（含捆绑包）即返，无最低消费要求"
+        }
+      ]
+    },
+    {
+      "id": "hilton-aspire",
+      "name": "Hilton Honors American Express Aspire Card",
+      "shortName": "Hilton Aspire",
+      "nameZh": "希尔顿 Aspire",
+      "issuer": "American Express",
+      "annualFee": 550,
+      "colorHex": "#1C2B4A",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000329_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
+      "sourceUpdated": "2026.09",
+      "credits": [
+        {
+          "id": "free-night",
+          "name": "年度免费房晚",
+          "nameEn": "Annual Free Night Reward",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每年续卡后发 1 晚（攻略称开卡后亦发）；有标准积分房的酒店均可兑，不限档次；发放后 1 年内有效"
+        },
+        {
+          "id": "free-night-30k",
+          "name": "消费 $30k 免费房晚",
+          "nameEn": "Free Night Reward ($30K Spend)",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "每个自然年累计消费满 $30,000 后获得 1 晚；8–12 周内邮件发码，1 年内有效"
+        },
+        {
+          "id": "free-night-60k",
+          "name": "消费 $60k 免费房晚",
+          "nameEn": "Free Night Reward ($60K Spend)",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "同一自然年再多消费 $30,000（累计 $60,000）再得 1 晚；1 年内有效"
+        },
+        {
+          "id": "flight-credit",
+          "name": "机票报销",
+          "nameEn": "Flight Credit",
+          "category": "airline",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Airlines (direct)",
+            "AmexTravel.com",
+            "Amex Travel App"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每季度最高 $50（全年 $200）；直接向航司或经 Amex Travel 购票，无需选航司；包机/度假套餐除外"
+        },
+        {
+          "id": "resort-credit",
+          "name": "希尔顿度假村报销",
+          "nameEn": "Hilton Resort Credit",
+          "category": "hotel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Hilton Resorts"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "上下半年各最高 $200（全年 $400）；须直接在参与的希尔顿度假村消费，预付不可退房价和 SLH 不算，杂费需挂房账"
+        },
+        {
+          "id": "clear-plus",
+          "name": "CLEAR+ 会员报销",
+          "nameEn": "CLEAR+ Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 219,
+          "merchants": [
+            "CLEAR+"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每自然年最高 $219，用本卡付 CLEAR+ 会费后返还；攻略页写 $189，以官网为准"
+        }
+      ]
+    },
+    {
+      "id": "hilton-surpass",
+      "name": "Hilton Honors American Express Surpass® Card",
+      "shortName": "Hilton Surpass",
+      "nameZh": "希尔顿 Surpass",
+      "issuer": "American Express",
+      "annualFee": 150,
+      "colorHex": "#2A2F45",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000328_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-hilton-surpass/",
+      "sourceUpdated": "2026.09",
+      "credits": [
+        {
+          "id": "hilton-credit",
+          "name": "希尔顿消费报销",
+          "nameEn": "Hilton Credit",
+          "category": "hotel",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每季度最高 $50（全年 $200）；须经希尔顿官方渠道预订或在酒店直接消费，OTA 不算，杂费需挂房账"
+        },
+        {
+          "id": "free-night-15k",
+          "name": "消费 $15k 免费房晚",
+          "nameEn": "Free Night Reward ($15K Spend)",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "每个自然年消费满 $15,000 获得 1 晚，每年最多 1 晚"
+        }
+      ]
+    },
+    {
+      "id": "hilton-business",
+      "name": "Hilton Honors American Express Business Card",
+      "shortName": "Hilton Business",
+      "nameZh": "希尔顿商业卡",
+      "issuer": "American Express",
+      "annualFee": 195,
+      "colorHex": "#2B2B2B",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000336_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-hilton-business/",
+      "sourceUpdated": "2026.09",
+      "credits": [
+        {
+          "id": "hilton-credit",
+          "name": "希尔顿消费报销",
+          "nameEn": "Hilton Credit",
+          "category": "hotel",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 60,
+          "merchants": [
+            "Hilton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每季度最高 $60（全年 $240）；须经希尔顿官方渠道预订或在酒店直接消费，OTA 不算，杂费需挂房账"
+        }
+      ]
+    },
+    {
+      "id": "marriott-brilliant",
+      "name": "Marriott Bonvoy Brilliant® American Express® Card",
+      "shortName": "Bonvoy Brilliant",
+      "nameZh": "万豪 Brilliant",
+      "issuer": "American Express",
+      "annualFee": 650,
+      "colorHex": "#1E1E1E",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000313_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-spg-luxury/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "dining-credit",
+          "name": "餐厅报销",
+          "nameEn": "Dining Credit",
+          "category": "dining",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 25,
+          "merchants": [
+            "Restaurants worldwide"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每月最高 $25（全年 $300），全球餐厅自动返还；酒吧、超市、面包店等不算，当月未用作废"
+        },
+        {
+          "id": "free-night",
+          "name": "年度免费房晚",
+          "nameEn": "Annual Free Night Award",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Marriott Bonvoy"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "续卡月之后发放，限兑换 85,000 分及以下的房晚；部分酒店另收度假村费"
+        },
+        {
+          "id": "earned-choice",
+          "name": "Earned Choice 年度奖励",
+          "nameEn": "Brilliant Earned Choice Award",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "次",
+          "amount": 1,
+          "merchants": [
+            "Marriott Bonvoy"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $60,000 后三选一：5 张 Suite Night Award、1 晚 85k 免费房券或 $750 床垫折扣"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "Global Entry 最高 $120 或 TSA PreCheck 最高 $85，二选一，每 4 年一次"
+        }
+      ]
+    },
+    {
+      "id": "delta-reserve",
+      "name": "Delta SkyMiles® Reserve American Express Card",
+      "shortName": "Delta Reserve",
+      "nameZh": "达美 Reserve",
+      "issuer": "American Express",
+      "annualFee": 650,
+      "colorHex": "#2C3440",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000383_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-delta-reserve/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "companion-certificate",
+          "name": "同伴机票证书",
+          "nameEn": "Companion Certificate",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "Delta",
+            "Delta Vacations"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "续卡后发放；美国境内及往返墨西哥/加勒比/中美洲 First、Comfort、Main 往返，税费 $22–$250，Basic 不可用"
+        },
+        {
+          "id": "resy-credit",
+          "name": "Resy 餐厅报销",
+          "nameEn": "Resy Credit",
+          "category": "dining",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 20,
+          "merchants": [
+            "Resy",
+            "Tock"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需先注册；每月最高 $20（全年 $240），限美国 Resy 餐厅；2026.9.15 起含 Tock 预付/订金，当月未用作废"
+        },
+        {
+          "id": "rideshare-credit",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Uber",
+            "Lyft",
+            "Curb",
+            "Alto"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需先注册；每月最高 $10（全年 $120），限美国境内网约车，外卖/单车/租车等不算"
+        },
+        {
+          "id": "delta-stays",
+          "name": "Delta Stays 酒店报销",
+          "nameEn": "Delta Stays Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Delta Stays"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每自然年最高 $200；须在 Delta Stays 新订预付酒店或度假屋，Delta Vacations 与杂费不算"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "Global Entry 最高 $120 或 TSA PreCheck 最高 $85，二选一，每 4 年一次"
+        },
+        {
+          "id": "sky-club-visits",
+          "name": "Sky Club 年度次数",
+          "nameEn": "Delta Sky Club Visits",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "次",
+          "amount": 15,
+          "merchants": [
+            "Delta Sky Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "乘达美航班时每个 Medallion 年（2/1–次年 1/31）15 次；自然年消费满 $75k 解锁无限次"
+        },
+        {
+          "id": "sky-club-guest-passes",
+          "name": "Sky Club 同行客人券",
+          "nameEn": "Delta Sky Club One-Time Guest Passes",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 4,
+          "merchants": [
+            "Delta Sky Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "仅主卡持卡人；每个 Medallion 年（2/1–次年 1/31）4 张，可带同乘达美航班的客人进 Sky Club"
+        }
+      ]
+    },
+    {
+      "id": "delta-platinum",
+      "name": "Delta SkyMiles® Platinum American Express Card",
+      "shortName": "Delta Platinum",
+      "nameZh": "达美白金卡",
+      "issuer": "American Express",
+      "annualFee": 350,
+      "colorHex": "#8C8F93",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000384_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-platinum-delta-skymiles/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "companion-certificate",
+          "name": "同伴机票证书",
+          "nameEn": "Companion Certificate",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "Delta",
+            "Delta Vacations"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "续卡月发放；Delta Main 往返美国境内/墨西哥/加勒比/中美洲；税费 $22–$250；Basic 不可用"
+        },
+        {
+          "id": "resy-credit",
+          "name": "Resy 餐厅报销",
+          "nameEn": "Resy Credit",
+          "category": "dining",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Resy",
+            "Tock"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需先注册；每月最高 $10（全年 $120），限美国 Resy 餐厅；2026.9.15 起含 Tock 预付/订金，当月未用作废"
+        },
+        {
+          "id": "rideshare-credit",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Uber",
+            "Lyft",
+            "Curb",
+            "Alto"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需先注册；每月最高 $10（全年 $120），限美国境内网约车，外卖/单车/租车等不算"
+        },
+        {
+          "id": "delta-stays",
+          "name": "Delta Stays 酒店报销",
+          "nameEn": "Delta Stays Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "Delta Stays"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每年最高 $150；须在 Delta Stays 新订预付酒店或度假屋，Delta Vacations 与杂费不算"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "Global Entry 最高 $120 或 TSA PreCheck 最高 $85，二选一，每 4 年一次"
+        }
+      ]
+    },
+    {
+      "id": "delta-gold",
+      "name": "Delta SkyMiles® Gold American Express Card",
+      "shortName": "Delta Gold",
+      "nameZh": "达美金卡",
+      "issuer": "American Express",
+      "annualFee": 150,
+      "colorHex": "#C9A55C",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000385_480x304_straight_noname.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/amex-gold-delta-skymiles/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "delta-flight-credit",
+          "name": "消费 $10k 达美机票券",
+          "nameEn": "Delta Flight Credit ($10K Spend)",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Delta",
+            "Delta Vacations"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $10,000 后 6–8 周发 $200 达美 eCredit，仅抵机票（含税），发放后 1 年内有效"
+        },
+        {
+          "id": "rideshare-credit",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Uber",
+            "Lyft",
+            "Curb",
+            "Alto"
+          ],
+          "enrollmentRequired": true,
+          "conditional": true,
+          "notes": "新增权益，首次续卡后才开始；需先注册，每月最高 $10（全年 $120），限美国境内网约车"
+        },
+        {
+          "id": "delta-stays",
+          "name": "Delta Stays 酒店报销",
+          "nameEn": "Delta Stays Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Delta Stays"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每自然年最高 $100；须在 Delta Stays 新订预付酒店或度假屋，Delta Vacations 与杂费不算"
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "name": "Chase Sapphire Reserve®",
+      "shortName": "Sapphire Reserve",
+      "nameZh": "蓝宝石 Reserve (CSR)",
+      "issuer": "Chase",
+      "annualFee": 795,
+      "colorHex": "#1C2B4A",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire_reserve_card_Halo.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-sapphire-reserve/",
+      "sourceUpdated": "2026.09",
+      "credits": [
+        {
+          "id": "travel-credit",
+          "name": "年度旅行报销",
+          "nameEn": "Annual Travel Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Airlines",
+            "Hotels",
+            "Car rental",
+            "Transit",
+            "Parking & tolls"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "各类旅行消费自动抵扣，按开卡周年重置；被报销的部分不累积积分"
+        },
+        {
+          "id": "the-edit",
+          "name": "The Edit 酒店报销",
+          "nameEn": "The Edit Hotel Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "The Edit",
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Chase Travel 预付 The Edit 酒店且至少住 2 晚；每笔最多抵 $250，自然年合计 $500"
+        },
+        {
+          "id": "dining",
+          "name": "Exclusive Tables 餐饮报销",
+          "nameEn": "Exclusive Tables Dining Credit",
+          "category": "dining",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "OpenTable",
+            "Sapphire Reserve Exclusive Tables"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "在 OpenTable 上的 Sapphire Reserve Exclusive Tables 合作餐厅用餐，上下半年各 $150"
+        },
+        {
+          "id": "stubhub",
+          "name": "StubHub 票务报销",
+          "nameEn": "StubHub Credit",
+          "category": "entertainment",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "StubHub",
+            "viagogo"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在 Chase 一次性激活；演唱会、赛事等门票，上下半年各 $150，无最低消费",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "doordash-promo",
+          "name": "DoorDash 每月 $15 优惠",
+          "nameEn": "DoorDash Monthly Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 15,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一张，任意类型订单（含餐厅）可用，当月不用作废",
+          "validUntil": "2029-12-31"
+        },
+        {
+          "id": "doordash-non-restaurant-1",
+          "replaces": [
+            "doordash-non-restaurant"
+          ],
+          "name": "DoorDash 非餐厅优惠 #1",
+          "nameEn": "DoorDash Non-Restaurant Promo #1",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每月两张 $10 券之一，限一笔非餐厅订单（超市、便利店、零售等），当月有效；需 Chase DashPass",
+          "validUntil": "2029-12-31"
+        },
+        {
+          "id": "doordash-non-restaurant-2",
+          "replaces": [
+            "doordash-non-restaurant"
+          ],
+          "name": "DoorDash 非餐厅优惠 #2",
+          "nameEn": "DoorDash Non-Restaurant Promo #2",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每月两张 $10 券之一，限一笔非餐厅订单（超市、便利店、零售等），当月有效；需 Chase DashPass",
+          "validUntil": "2029-12-31"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft 乘车额度",
+          "nameEn": "Lyft Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Lyft"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "本卡设为 Lyft 付款方式后每月获 $10 App 内乘车额度，当月有效",
+          "validUntil": "2027-09-30"
+        },
+        {
+          "id": "peloton",
+          "name": "Peloton 会员报销",
+          "nameEn": "Peloton Membership Credit",
+          "category": "fitness",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Peloton"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在 Chase 一次性激活；用本卡付 Peloton 会员月费（如 All-Access），每月最多返 $10",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        },
+        {
+          "id": "southwest-credit",
+          "name": "Southwest 机票报销",
+          "nameEn": "Southwest Airlines Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "Southwest",
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $75K 后解锁；经 Chase Travel 预订 Southwest 机票时抵扣"
+        },
+        {
+          "id": "shops-at-chase",
+          "name": "Shops at Chase 购物报销",
+          "nameEn": "Shops at Chase Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 250,
+          "merchants": [
+            "Shops at Chase"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $75K 后解锁；在 Shops at Chase 购物时抵扣"
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-preferred",
+      "name": "Chase Sapphire Preferred®",
+      "shortName": "Sapphire Preferred",
+      "nameZh": "蓝宝石 Preferred (CSP)",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "colorHex": "#1F4E8C",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire-preferredcard2026.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-sapphire-preferred/",
+      "sourceUpdated": "2026.08",
+      "credits": [
+        {
+          "id": "hotel-credit",
+          "name": "Chase Travel 酒店报销",
+          "nameEn": "Chase Travel Hotel Credit",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Chase Travel 订酒店自动抵扣，按开卡周年年度计；2026.6.15 前该额度为 $50"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        },
+        {
+          "id": "doordash-non-restaurant",
+          "name": "DoorDash 非餐厅优惠",
+          "nameEn": "DoorDash Non-Restaurant Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一笔非餐厅订单（超市、零售等）减 $10，当月有效",
+          "validUntil": "2029-12-31"
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-reserve-business",
+      "name": "Chase Sapphire Reserve for Business℠",
+      "shortName": "Sapphire Reserve for Business",
+      "nameZh": "蓝宝石 Reserve 商业卡 (CSRB)",
+      "issuer": "Chase",
+      "annualFee": 795,
+      "colorHex": "#1C2B4A",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire_reserve_biz_card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-sapphire-reserve-for-business/",
+      "sourceUpdated": "2026.09",
+      "credits": [
+        {
+          "id": "travel-credit",
+          "name": "年度旅行报销",
+          "nameEn": "Annual Travel Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Airlines",
+            "Hotels",
+            "Car rental",
+            "Transit",
+            "Parking & tolls"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "各类旅行消费自动抵扣，按开卡周年重置；被报销的部分不累积积分"
+        },
+        {
+          "id": "the-edit",
+          "name": "The Edit 酒店报销",
+          "nameEn": "The Edit Hotel Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "The Edit",
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Chase Travel 预付 The Edit 酒店且至少住 2 晚；每笔最多抵 $250，自然年合计 $500"
+        },
+        {
+          "id": "the-edit-2027-extra",
+          "name": "The Edit 额外酒店报销",
+          "nameEn": "The Edit Additional Hotel Credit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "The Edit",
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "2027 年起每自然年再加两笔 $250，与基础额度合计 $1,000；使用规则同 The Edit",
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "doordash-restaurant",
+          "name": "DoorDash 餐厅优惠",
+          "nameEn": "DoorDash Restaurant Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 5,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一笔餐厅订单减 $5，当月不用作废",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "doordash-non-restaurant-1",
+          "replaces": [
+            "doordash-non-restaurant"
+          ],
+          "name": "DoorDash 非餐厅优惠 #1",
+          "nameEn": "DoorDash Non-Restaurant Promo #1",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每月两张 $10 券之一，限一笔非餐厅订单（超市、零售等），当月有效；需 Chase DashPass",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "doordash-non-restaurant-2",
+          "replaces": [
+            "doordash-non-restaurant"
+          ],
+          "name": "DoorDash 非餐厅优惠 #2",
+          "nameEn": "DoorDash Non-Restaurant Promo #2",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每月两张 $10 券之一，限一笔非餐厅订单（超市、零售等），当月有效；需 Chase DashPass",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft 乘车额度",
+          "nameEn": "Lyft Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Lyft"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "本卡设为 Lyft 付款方式后每月获 $10 App 内乘车额度，当月有效",
+          "validUntil": "2027-09-30"
+        },
+        {
+          "id": "ziprecruiter",
+          "name": "ZipRecruiter 招聘报销",
+          "nameEn": "ZipRecruiter Credit",
+          "category": "other",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "ZipRecruiter"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接在 ziprecruiter.com 消费自动抵扣，上下半年各 $200",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "google-workspace",
+          "name": "Google Workspace 报销",
+          "nameEn": "Google Workspace Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Google Workspace"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接向 Google Workspace 支付订阅费抵扣，每自然年最多 $200",
+          "validUntil": "2029-12-31"
+        },
+        {
+          "id": "giftcards",
+          "name": "精选礼品卡报销",
+          "nameEn": "Curated Gift Card Credit",
+          "category": "shopping",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "giftcards.com/reservebusiness"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "在 giftcards.com/reservebusiness 的指定礼品卡系列购买，上下半年各 $50",
+          "validUntil": "2028-10-31"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        },
+        {
+          "id": "southwest-credit",
+          "name": "Southwest 机票报销",
+          "nameEn": "Southwest Airlines Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "Southwest",
+            "Chase Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $120K 后解锁；经 Chase Travel 预订 Southwest 机票时抵扣"
+        },
+        {
+          "id": "shops-at-chase",
+          "name": "Shops at Chase 购物报销",
+          "nameEn": "Shops at Chase Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 500,
+          "merchants": [
+            "Shops at Chase"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $120K 后解锁；在 Shops at Chase 购物时抵扣"
+        }
+      ]
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "name": "Chase Freedom Unlimited®",
+      "shortName": "Freedom Unlimited",
+      "nameZh": "Chase Freedom Unlimited 卡 (CFU)",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "colorHex": "#1A5FB4",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_unlimited_card_alt.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-freedom-unlimited/",
+      "sourceUpdated": "2026.06",
+      "credits": []
+    },
+    {
+      "id": "chase-freedom",
+      "name": "Chase Freedom®",
+      "shortName": "Freedom",
+      "nameZh": "Chase Freedom 卡（旧版，已停发）",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "colorHex": "#3A7BD5",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面（经典蓝）",
+          "url": "https://www.uscreditcardguide.com/wp-content/uploads/freedom_card-2.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-freedom/",
+      "sourceUpdated": "2020.09",
+      "credits": []
+    },
+    {
+      "id": "united-club-card",
+      "name": "United Club℠ Card",
+      "shortName": "United Club",
+      "nameZh": "美联航 Club 卡 (UA Club)",
+      "issuer": "Chase",
+      "annualFee": 695,
+      "colorHex": "#1B1F2A",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_club_new_infinite_card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/united-mileageplus-club/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "renowned-hotels",
+          "name": "Renowned Hotels 酒店报销",
+          "nameEn": "Renowned Hotels and Resorts Credit",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Renowned Hotels and Resorts"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接在 Renowned Hotels and Resorts 预付（Pay Now）订房抵扣，按开卡周年年度计"
+        },
+        {
+          "id": "rideshare",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 12,
+          "monthOverrides": {
+            "12": 18
+          },
+          "merchants": [
+            "Uber",
+            "Lyft"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需每年注册一次；1–11 月每月 $12，12 月 $18，自然年合计 $150"
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis/Budget 租车返现",
+          "nameEn": "Avis/Budget Car Rental Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Avis",
+            "Budget",
+            "mileageplustravel.united.com"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 mileageplustravel 订 Avis/Budget 且至少租 2 天，每周年前两次各返 $50 TravelBank"
+        },
+        {
+          "id": "instacart-1",
+          "replaces": [
+            "instacart"
+          ],
+          "name": "Instacart 报销 #1",
+          "nameEn": "Instacart Credit #1",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月两张 $10 券之一，限一笔订单，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "instacart-2",
+          "replaces": [
+            "instacart"
+          ],
+          "name": "Instacart 报销 #2",
+          "nameEn": "Instacart Credit #2",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月两张 $10 券之一，限一笔订单，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX 机票报销",
+          "nameEn": "JSX Credit",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "JSX"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接向 JSX 购买机票抵扣，按开卡周年年度计"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        },
+        {
+          "id": "award-flight-discount",
+          "name": "奖励机票 10K 里程折扣",
+          "nameEn": "10,000-Mile Award Flight Discount",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 2,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年每消费满 $20K 得一张 10,000 里程兑换机票折扣，每年最多 2 张"
+        },
+        {
+          "id": "club-passes",
+          "name": "United Club 单次通行券",
+          "nameEn": "United Club One-Time Passes",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 4,
+          "merchants": [
+            "United Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "首个开卡周年起每年 4 张；需持有 All Access 会籍且账户添加了附属卡持卡人"
+        }
+      ]
+    },
+    {
+      "id": "united-quest",
+      "name": "United Quest℠ Card",
+      "shortName": "United Quest",
+      "nameZh": "美联航 Quest 卡 (UA Quest)",
+      "issuer": "Chase",
+      "annualFee": 350,
+      "colorHex": "#2A3A4F",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_quest_new_card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-ua-quest/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "travelbank",
+          "name": "United TravelBank 年度额度",
+          "nameEn": "United TravelBank Cash",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "开卡时及每个开卡周年各存入 $200 TravelBank，可用于购买 United 机票"
+        },
+        {
+          "id": "anniversary-award-discount",
+          "name": "周年奖励机票 10K 折扣",
+          "nameEn": "Anniversary 10,000-Mile Award Discount",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "从首个开卡周年起每年一张 10,000 里程兑换机票折扣"
+        },
+        {
+          "id": "spend-award-discount",
+          "name": "消费奖励机票 10K 折扣",
+          "nameEn": "Spend-Based 10,000-Mile Award Discount",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $20K 后获得一张 10,000 里程兑换机票折扣"
+        },
+        {
+          "id": "economy-plus-upgrades",
+          "name": "Economy Plus 座位升级券",
+          "nameEn": "Economy Plus Seat Upgrades",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 2,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $40K 后获得 2 次 Economy Plus 座位升级"
+        },
+        {
+          "id": "renowned-hotels",
+          "name": "Renowned Hotels 酒店报销",
+          "nameEn": "Renowned Hotels and Resorts Credit",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "Renowned Hotels and Resorts"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接在 Renowned Hotels and Resorts 预付（Pay Now）订房抵扣，按开卡周年年度计"
+        },
+        {
+          "id": "rideshare",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 8,
+          "monthOverrides": {
+            "12": 12
+          },
+          "merchants": [
+            "Uber",
+            "Lyft"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需每年注册一次；1–11 月每月 $8，12 月 $12，自然年合计 $100"
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis/Budget 租车返现",
+          "nameEn": "Avis/Budget Car Rental Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 80,
+          "merchants": [
+            "Avis",
+            "Budget",
+            "mileageplustravel.united.com"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 mileageplustravel 订 Avis/Budget 且至少租 2 天，每周年前两次各返 $40 TravelBank"
+        },
+        {
+          "id": "instacart-10",
+          "replaces": [
+            "instacart"
+          ],
+          "name": "Instacart $10 券",
+          "nameEn": "Instacart $10 Credit",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月 $10 + $5 两张券中的 $10 券，限一笔订单，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "instacart-5",
+          "replaces": [
+            "instacart"
+          ],
+          "name": "Instacart $5 券",
+          "nameEn": "Instacart $5 Credit",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 5,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月 $10 + $5 两张券中的 $5 券，限一笔订单，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX 机票报销",
+          "nameEn": "JSX Credit",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "JSX"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接向 JSX 购买机票抵扣，按开卡周年年度计"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        }
+      ]
+    },
+    {
+      "id": "united-explorer",
+      "name": "United℠ Explorer Card",
+      "shortName": "United Explorer",
+      "nameZh": "美联航 Explorer 卡 (UA Explorer)",
+      "issuer": "Chase",
+      "annualFee": 150,
+      "colorHex": "#1E4D8C",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_explorer_new_card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-united-mileageplus-explorer/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "united-hotels",
+          "name": "United Hotels 酒店报销",
+          "nameEn": "United Hotels Credit",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "United Hotels"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 United Hotels 预付（Pay Now）订房，每周年前两次入住各抵 $50"
+        },
+        {
+          "id": "rideshare",
+          "name": "网约车报销",
+          "nameEn": "Rideshare Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 5,
+          "merchants": [
+            "Uber",
+            "Lyft"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需每年注册一次；每月最多返 $5，自然年合计 $60"
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis/Budget 租车返现",
+          "nameEn": "Avis/Budget Car Rental Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Avis",
+            "Budget",
+            "mileageplustravel.united.com"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 mileageplustravel 订 Avis/Budget 且至少租 2 天，每周年前两次各返 $25 TravelBank"
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart 报销",
+          "nameEn": "Instacart Credit",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月一张 $10 券，限一笔订单，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX 机票报销",
+          "nameEn": "JSX Credit",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "JSX"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "直接向 JSX 购买机票抵扣，按开卡周年年度计"
+        },
+        {
+          "id": "club-passes",
+          "name": "United Club 单次通行券",
+          "nameEn": "United Club One-Time Passes",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 2,
+          "merchants": [
+            "United Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "开卡后及此后每 12 个月发放 2 张到 MileagePlus 账户"
+        },
+        {
+          "id": "travelbank-spend",
+          "name": "消费奖励 TravelBank",
+          "nameEn": "Spend-Based TravelBank Cash",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $10K 后获得 $100 TravelBank，可用于 United 机票"
+        },
+        {
+          "id": "spend-award-discount",
+          "name": "消费奖励机票 10K 折扣",
+          "nameEn": "Spend-Based 10,000-Mile Award Discount",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $20K 后获得一张 10,000 里程兑换机票折扣"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        }
+      ]
+    },
+    {
+      "id": "marriott-bonvoy-boundless",
+      "name": "Marriott Bonvoy Boundless® Credit Card",
+      "shortName": "Bonvoy Boundless",
+      "nameZh": "万豪 Boundless 卡",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "colorHex": "#2B2D33",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott-bonvoy-boundless-card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-marriott-premier-plus/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "free-night",
+          "name": "周年免费房晚",
+          "nameEn": "Anniversary Free Night Award",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Marriott"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "续卡后发放，可兑最高 35K 积分的房晚，另可补最多 15K 积分；有效期 1 年"
+        },
+        {
+          "id": "airline-credit",
+          "name": "航空报销",
+          "nameEn": "Airline Statement Credit",
+          "category": "airline",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 50,
+          "merchants": [
+            "Airlines (direct)"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "每半年直接向航司消费满 $250 返 $50；老卡需激活且 2026 年底结束，新卡至 2027.6.30",
+          "validFrom": "2026-01-01",
+          "validUntil": "2027-06-30"
+        },
+        {
+          "id": "doordash-non-restaurant",
+          "name": "DoorDash 非餐厅优惠",
+          "nameEn": "DoorDash Non-Restaurant Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一笔非餐厅订单减 $10。2026.9 前激活者为每季度 $10",
+          "validUntil": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "ihg-one-rewards-premier",
+      "name": "IHG One Rewards Premier Credit Card",
+      "shortName": "IHG Premier",
+      "nameZh": "IHG Premier 卡",
+      "issuer": "Chase",
+      "annualFee": 150,
+      "colorHex": "#3A3F47",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihgpremiercardart2026.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-ihg-premier/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "free-night",
+          "name": "周年免费房晚",
+          "nameEn": "Anniversary Free Night",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "IHG"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "续卡后发放，可兑最高 50K 积分的房晚，可不限量补积分；有效期 12 个月"
+        },
+        {
+          "id": "food-beverage",
+          "name": "IHG 餐饮券",
+          "nameEn": "Food & Beverage Reward",
+          "category": "dining",
+          "period": "quarterly",
+          "unit": "usd",
+          "amount": 25,
+          "merchants": [
+            "IHG Hotels"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每季度一张 $25 券发到 IHG 账户，入住时抵房账中的餐饮消费，仅当季有效"
+        },
+        {
+          "id": "airline-credit",
+          "name": "航空报销",
+          "nameEn": "Airline Statement Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Airlines (direct)"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每自然年用本卡直接向航司购买机票，单笔满 $250 自动返 $100（一年一次）",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "united-travelbank",
+          "name": "United TravelBank 额度",
+          "nameEn": "United TravelBank Cash",
+          "category": "airline",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 25,
+          "merchants": [
+            "United"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在 ihg.com/united 一次性登记；上下半年各存入 $25（约 1/5、7/5 到账）"
+        },
+        {
+          "id": "doordash-non-restaurant",
+          "name": "DoorDash 非餐厅优惠",
+          "nameEn": "DoorDash Non-Restaurant Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一笔非餐厅订单减 $10。2026.9 前激活者为每季度 $10",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart 报销",
+          "nameEn": "Instacart Credit",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Instacart"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡开通 Instacart+；每月一笔满 $10 的订单减 $10，当月有效",
+          "validUntil": "2027-12-31"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck",
+            "NEXUS"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费后自动报销，每 4 年最高 $120"
+        }
+      ]
+    },
+    {
+      "id": "world-of-hyatt",
+      "name": "World of Hyatt Credit Card",
+      "shortName": "World of Hyatt",
+      "nameZh": "凯悦信用卡 (World of Hyatt)",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "colorHex": "#1F3B5C",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/world_of_hyatt_card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-world-of-hyatt/",
+      "sourceUpdated": "2026.08",
+      "credits": [
+        {
+          "id": "free-night",
+          "name": "周年免费房晚",
+          "nameEn": "Anniversary Free Night",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hyatt"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个开卡周年后约 10 周内发放，限 Category 1–4 酒店；有效期 12 个月"
+        },
+        {
+          "id": "spend-free-night",
+          "name": "消费奖励免费房晚",
+          "nameEn": "Spend-Based Free Night",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Hyatt"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "自然年消费满 $15K 后获得一晚 Category 1–4 房券，有效期 12 个月"
+        },
+        {
+          "id": "doordash-non-restaurant",
+          "name": "DoorDash 非餐厅优惠",
+          "nameEn": "DoorDash Non-Restaurant Promo",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "DoorDash"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需用本卡激活 DashPass；每月一笔非餐厅订单减 $10。2026.9 前激活者为每季度 $10",
+          "validUntil": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "chase-ritz-carlton",
+      "name": "The Ritz-Carlton™ Credit Card",
+      "shortName": "Ritz-Carlton",
+      "nameZh": "Chase 丽思卡尔顿卡（栗子卡）",
+      "issuer": "Chase",
+      "annualFee": 450,
+      "colorHex": "#1C2333",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://www.uscreditcardguide.com/wp-content/uploads/marriott_ritz-card.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-ritz-carlton/",
+      "sourceUpdated": "2025.12",
+      "credits": [
+        {
+          "id": "free-night",
+          "name": "85k 免房券",
+          "nameEn": "Annual Free Night Award (85k)",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Marriott Bonvoy"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个持卡周年后发放，可订 85k 点以内的万豪酒店，最多可再加 25k 点"
+        },
+        {
+          "id": "airline-incidental",
+          "name": "航空杂费报销",
+          "nameEn": "Airline Incidental Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "行李费",
+            "选座/升舱",
+            "机场休息室",
+            "机上 Wi-Fi/餐饮"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "日历年上限 $300，不含机票；须在消费后 4 个账单周期内由主卡人致电申请"
+        },
+        {
+          "id": "club-upgrades",
+          "name": "Club Level 升级券",
+          "nameEn": "Club Level Upgrades",
+          "category": "hotel",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 3,
+          "merchants": [
+            "The Ritz-Carlton"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个账户年 3 张，限现金付费入住丽思卡尔顿（最多 7 晚）时升级 Club Level"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "amazon-prime-visa",
+      "name": "Prime Visa",
+      "shortName": "Prime Visa",
+      "nameZh": "Chase Amazon Prime 卡",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "colorHex": "#232F3E",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/prime-visa.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/chase-amazon-prime/",
+      "sourceUpdated": "2026.11",
+      "credits": []
+    },
+    {
+      "id": "capital-one-venture-x",
+      "name": "Capital One Venture X Rewards Credit Card",
+      "shortName": "Venture X",
+      "nameZh": "Capital One Venture X 卡",
+      "issuer": "Capital One",
+      "annualFee": 395,
+      "colorHex": "#1C1C1E",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://ecm.capitalone.com/WCM/card/products/venture-x-card-art.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/capital-one-venture-x/",
+      "sourceUpdated": "2026.02",
+      "credits": [
+        {
+          "id": "travel-credit",
+          "name": "Capital One Travel 报销",
+          "nameEn": "Capital One Travel Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Capital One Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "仅限经 Capital One Travel 预订机票/酒店/租车，下单时可直接抵扣；按账户周年重置"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-x-business",
+      "name": "Capital One Venture X Business Card",
+      "shortName": "Venture X Business",
+      "nameZh": "Capital One Venture X 商业卡",
+      "issuer": "Capital One",
+      "annualFee": 395,
+      "colorHex": "#2B2B2E",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://ecm.capitalone.com/WCM/card/products/vxb-card-alt-at-2x.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/capital-one-venture-x-business/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "travel-credit",
+          "name": "Capital One Business Travel 报销",
+          "nameEn": "Capital One Business Travel Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Capital One Business Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "仅限经 Capital One Business Travel 预订，下单时抵扣；按账户周年重置"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-elite",
+      "name": "Citi Strata Elite℠ Card",
+      "shortName": "Strata Elite",
+      "nameZh": "花旗 Strata Elite 卡",
+      "issuer": "Citi",
+      "annualFee": 595,
+      "colorHex": "#1F2326",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-elite-credit-card/citi-strata-elite-credit-card_306x192.webp"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/citi-strata-elite/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "hotel-credit",
+          "name": "Citi Travel 酒店报销",
+          "nameEn": "Annual Hotel Benefit",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "Citi Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Citi Travel 预订至少 2 晚的酒店时抵扣；按日历年计，未用完余额同年内可继续用"
+        },
+        {
+          "id": "splurge-credit",
+          "name": "Splurge 报销",
+          "nameEn": "Splurge Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "1stDibs",
+            "American Airlines",
+            "Best Buy",
+            "Future Personal Training",
+            "Live Nation"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在账户中选定最多 2 个品牌，日历年合计最高 $200；AA、Live Nation 部分消费不计"
+        },
+        {
+          "id": "blacklane",
+          "name": "Blacklane 专车报销",
+          "nameEn": "Blacklane Credit",
+          "category": "travel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Blacklane"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "1–6 月、7–12 月各最高 $100，用于 Blacklane 专车接送"
+        },
+        {
+          "id": "admirals-club-passes",
+          "name": "Admirals Club 通行证",
+          "nameEn": "Admirals Club Passes",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 4,
+          "merchants": [
+            "American Airlines Admirals Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每日历年发 4 张 Admirals Club 单次通行证"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Citi Strata Premier® Card",
+      "shortName": "Strata Premier",
+      "nameZh": "花旗 Strata Premier 卡",
+      "issuer": "Citi",
+      "annualFee": 95,
+      "colorHex": "#1D2B4F",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-premier-credit-card/citi-strata-premier-credit-card_306x192.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/citi-thankyou-premier/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "hotel-savings",
+          "name": "酒店 $100 优惠",
+          "nameEn": "Annual Hotel Savings",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Citi Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "经 Citi Travel 单笔预订酒店满 $500（不含税费）立减 $100，每日历年一次"
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-executive",
+      "name": "Citi® / AAdvantage® Executive World Legend Mastercard®",
+      "shortName": "AAdvantage Executive",
+      "nameZh": "花旗 AA Executive 卡",
+      "issuer": "Citi",
+      "annualFee": 695,
+      "colorHex": "#3A3D42",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-executive-world-legend-mastercard/citi-aadvantage-executive-world-legend-mastercard_306x192.webp"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/citi-aadvantage-executive/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "aa-vacations",
+          "name": "AA Vacations 报销",
+          "nameEn": "AA Vacations Credit",
+          "category": "travel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 250,
+          "merchants": [
+            "AA Vacations"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "上、下半年各 $250，用于经 AA Vacations 预订的度假套餐"
+        },
+        {
+          "id": "inkind-dining",
+          "name": "inKind 餐饮报销",
+          "nameEn": "inKind Dining Credit",
+          "category": "dining",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "inKind"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在 inKind App 把本卡设为首选支付；上下半年各 $100，2026.10.25 起生效"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft 报销",
+          "nameEn": "Lyft Credit",
+          "category": "rideshare",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 15,
+          "merchants": [
+            "Lyft"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "当月先用本卡完成 3 次 Lyft 行程后才可获得，每月最高 $15，不累积"
+        },
+        {
+          "id": "avis-budget",
+          "name": "Avis / Budget 租车报销",
+          "nameEn": "Avis / Budget Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Avis",
+            "Budget"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "在 avis.com 或 budget.com 预付租车可用，每日历年最高 $120"
+        },
+        {
+          "id": "inflight-admirals",
+          "name": "机上及 Admirals Club 消费报销",
+          "nameEn": "Inflight & Admirals Club Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "American Airlines 机上消费",
+            "Admirals Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "AA 机上消费及 Admirals Club 内消费可报，每日历年最高 $100"
+        },
+        {
+          "id": "omni-free-night",
+          "name": "Omni 酒店免费房晚",
+          "nameEn": "Omni Hotels Free Night",
+          "category": "hotel",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "晚",
+          "amount": 1,
+          "merchants": [
+            "Omni Hotels & Resorts"
+          ],
+          "enrollmentRequired": true,
+          "conditional": true,
+          "notes": "需注册 Omni Champion 并完成一次至少 2 晚的住宿后获得 1 晚免房"
+        },
+        {
+          "id": "grubhub",
+          "name": "Grubhub 报销",
+          "nameEn": "Grubhub Credit",
+          "category": "delivery",
+          "period": "monthly",
+          "unit": "usd",
+          "amount": 10,
+          "merchants": [
+            "Grubhub"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "仅限 2026.8.23 前获批的老账户，每月 $10；据报道 2027.8.31 后取消",
+          "validUntil": "2027-08-31"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-globe",
+      "name": "Citi® / AAdvantage® Globe™ Mastercard®",
+      "shortName": "AAdvantage Globe",
+      "nameZh": "花旗 AA Globe 卡",
+      "issuer": "Citi",
+      "annualFee": 350,
+      "colorHex": "#1E3A5F",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-globe-mastercard/citi-aadvantage-globe-mastercard_306x192.webp"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/citi-aadvantage-globe/",
+      "sourceUpdated": "2026.12",
+      "credits": [
+        {
+          "id": "admirals-globe-passes",
+          "name": "Admirals Club Globe Pass",
+          "nameEn": "Admirals Club Globe Passes",
+          "category": "airline",
+          "period": "annual",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 4,
+          "merchants": [
+            "American Airlines Admirals Club"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每日历年发 4 张单次通行证，仅主卡持卡人获得"
+        },
+        {
+          "id": "splurge-credit",
+          "name": "Splurge 报销",
+          "nameEn": "Splurge Credit",
+          "category": "shopping",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "1stDibs",
+            "AA Hotels",
+            "Future Personal Training",
+            "Live Nation"
+          ],
+          "enrollmentRequired": true,
+          "conditional": false,
+          "notes": "需在账户中选定最多 2 个品牌，日历年内合计最高 $100"
+        },
+        {
+          "id": "turo",
+          "name": "Turo 租车报销",
+          "nameEn": "Turo Credit",
+          "category": "travel",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 240,
+          "merchants": [
+            "Turo"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每次 Turo 行程最多返 $30，日历年累计上限 $240"
+        },
+        {
+          "id": "inflight",
+          "name": "AA 机上消费报销",
+          "nameEn": "Inflight Purchase Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "American Airlines 机上消费"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "AA 航班机上餐饮、Wi-Fi 等消费可报，每日历年最高 $100"
+        },
+        {
+          "id": "companion-certificate",
+          "name": "同行票",
+          "nameEn": "Companion Certificate",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "American Airlines"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "第二年起每个持卡周年发放，无消费要求；限美国境内经济舱往返，同行人付 $99 加税费"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-platinum-select",
+      "name": "Citi® / AAdvantage® Platinum Select® World Elite Mastercard®",
+      "shortName": "AAdvantage Platinum Select",
+      "nameZh": "花旗 AA Platinum Select 卡",
+      "issuer": "Citi",
+      "annualFee": 99,
+      "colorHex": "#A7ACB1",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-platinum-elite-credit-card/citi-aadvantage-platinum-select-elite-credit-card_306x192.webp"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/citi-aadvantage-platinum-select/",
+      "sourceUpdated": "2026.12",
+      "credits": [
+        {
+          "id": "flight-discount",
+          "name": "AA 航班代金券",
+          "nameEn": "American Airlines Flight Discount",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 125,
+          "merchants": [
+            "American Airlines"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "持卡年内消费满 $20,000 并续卡后发放一张 $125 AA 代金券；2027-01-24 改版后涨到 $150"
+        },
+        {
+          "id": "inflight",
+          "name": "AA 机上消费报销",
+          "nameEn": "Inflight Purchase Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "American Airlines 机上消费"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "2027-01-24 改版后新增：AA 航班机上餐饮、Wi-Fi 等消费，每日历年最高 $100（改版前为机上消费 25% off）",
+          "validFrom": "2027-01-24"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "2027-01-24 改版后新增：用本卡支付申请费，每 4 年最高报销 $120",
+          "validFrom": "2027-01-24"
+        }
+      ]
+    },
+    {
+      "id": "us-bank-altitude-reserve",
+      "name": "U.S. Bank Altitude® Reserve Visa Infinite® Card",
+      "shortName": "Altitude Reserve",
+      "nameZh": "US Bank Altitude Reserve（UAR）",
+      "issuer": "U.S. Bank",
+      "annualFee": 400,
+      "colorHex": "#2E2E33",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://cdn.wallethub.com/common/product/images/creditcards/500/altitude-reserve-visa-infinite-credit-card-20052902c.jpg"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/us-bank-altitude-reserve/",
+      "sourceUpdated": "2025.12",
+      "credits": [
+        {
+          "id": "travel-credit",
+          "name": "旅行报销",
+          "nameEn": "Travel Credit",
+          "category": "travel",
+          "period": "cardmemberYear",
+          "unit": "usd",
+          "amount": 325,
+          "merchants": [
+            "U.S. Bank Travel Center"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "已停止新申请，仅老卡适用；2025.12.15 起须经 U.S. Bank Travel Center 预订才报销"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "atmos-summit",
+      "name": "Atmos™ Rewards Summit Visa Infinite® Card",
+      "shortName": "Atmos Summit",
+      "nameZh": "阿拉斯加 Atmos Summit 卡",
+      "issuer": "Bank of America",
+      "annualFee": 395,
+      "colorHex": "#1B2A3A",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/1bed_rewcm_v_atmos_visafront_infinite_250.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/boa-alaska-atmos-summit/",
+      "sourceUpdated": "2026.11",
+      "credits": [
+        {
+          "id": "companion-25k",
+          "name": "25k 全球同伴奖励",
+          "nameEn": "25k Global Companion Award",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "Alaska Airlines",
+            "Hawaiian Airlines",
+            "oneworld 伙伴"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个持卡周年发 1 张，可为同行人兑换最多 25k 里程的奖励票（自付税费）"
+        },
+        {
+          "id": "companion-100k",
+          "name": "100k 全球同伴奖励",
+          "nameEn": "100k Global Companion Award",
+          "category": "airline",
+          "period": "cardmemberYear",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 1,
+          "merchants": [
+            "Alaska Airlines",
+            "Hawaiian Airlines",
+            "oneworld 伙伴"
+          ],
+          "enrollmentRequired": false,
+          "conditional": true,
+          "notes": "持卡周年内消费满 $60,000 额外获得，可覆盖最多 100k 里程的同行奖励票"
+        },
+        {
+          "id": "lounge-passes",
+          "name": "Alaska Lounge 通行证",
+          "nameEn": "Alaska Lounge Passes",
+          "category": "airline",
+          "period": "quarterly",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 2,
+          "merchants": [
+            "Alaska Lounge"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个日历季度发 2 张单次通行证，全年共 8 张"
+        },
+        {
+          "id": "wifi-passes",
+          "name": "机上 Wi-Fi 券",
+          "nameEn": "Inflight Wi-Fi Passes",
+          "category": "airline",
+          "period": "quarterly",
+          "unit": "count",
+          "unitLabel": "张",
+          "amount": 2,
+          "merchants": [
+            "Alaska Airlines Wi-Fi"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "每个日历季度发 2 张机上 Wi-Fi 券，全年共 8 张"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "boa-premium-rewards-elite",
+      "name": "Bank of America® Premium Rewards® Elite Credit Card",
+      "shortName": "Premium Rewards Elite",
+      "nameZh": "美国银行 Premium Rewards Elite 卡",
+      "issuer": "Bank of America",
+      "annualFee": 550,
+      "colorHex": "#3B3B3F",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8cud_premrewelite_v_250x158.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/boa-premium-rewards-elite/",
+      "sourceUpdated": "2023.06",
+      "credits": [
+        {
+          "id": "airline-incidental",
+          "name": "航空杂费报销",
+          "nameEn": "Airline Incidental Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 300,
+          "merchants": [
+            "选座",
+            "行李费",
+            "机上消费",
+            "机场休息室"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "日历年额度，选座、托运、机上消费、休息室等杂费自动返还，不能抵机票"
+        },
+        {
+          "id": "lifestyle",
+          "name": "生活方式报销",
+          "nameEn": "Lifestyle Credit",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 150,
+          "merchants": [
+            "网约车",
+            "外卖",
+            "流媒体",
+            "健身订阅"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "日历年额度，网约车、外卖、流媒体订阅、健身订阅消费自动返还"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 120,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $120"
+        }
+      ]
+    },
+    {
+      "id": "boa-premium-rewards",
+      "name": "Bank of America® Premium Rewards® Credit Card",
+      "shortName": "Premium Rewards",
+      "nameZh": "美国银行 Premium Rewards 卡",
+      "issuer": "Bank of America",
+      "annualFee": 95,
+      "colorHex": "#1E2A44",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8CAL_prmsigcm_v_250_158.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/boa-premium-rewards/",
+      "sourceUpdated": "2026.10",
+      "credits": [
+        {
+          "id": "airline-incidental",
+          "name": "航空杂费报销",
+          "nameEn": "Airline Incidental Credit",
+          "category": "airline",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "选座",
+            "行李费",
+            "机场休息室"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "日历年额度，选座、托运行李、休息室等航空杂费自动返还，不能抵机票"
+        },
+        {
+          "id": "global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "nameEn": "Global Entry / TSA PreCheck Credit",
+          "category": "travel",
+          "period": "multiYear",
+          "periodYears": 4,
+          "unit": "usd",
+          "amount": 100,
+          "merchants": [
+            "Global Entry",
+            "TSA PreCheck"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "用本卡支付申请费，每 4 年最高报销 $100"
+        }
+      ]
+    },
+    {
+      "id": "boa-customized-cash-rewards",
+      "name": "Bank of America® Customized Cash Rewards Credit Card",
+      "shortName": "Customized Cash Rewards",
+      "nameZh": "美国银行 Customized Cash Rewards 卡",
+      "issuer": "Bank of America",
+      "annualFee": 0,
+      "colorHex": "#C8102E",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8ckn_cshsigcm_v_250x158.png"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/boa-cash-rewards/",
+      "sourceUpdated": "2026.10",
+      "credits": []
+    },
+    {
+      "id": "bilt-palladium",
+      "name": "Bilt Palladium Card",
+      "shortName": "Bilt Palladium",
+      "nameZh": "Bilt Palladium 卡",
+      "issuer": "Bilt",
+      "annualFee": 495,
+      "colorHex": "#A9A9A6",
+      "art": [
+        {
+          "id": "default",
+          "name": "标准卡面",
+          "url": "https://img.bilt.com/43819/1790799681-bilt-aspen.webp"
+        }
+      ],
+      "sourceURL": "https://www.uscreditcardguide.com/bilt-palladium/",
+      "credits": [
+        {
+          "id": "bilt-travel-hotel",
+          "name": "Bilt Travel 酒店报销",
+          "nameEn": "Bilt Travel Hotel Credit",
+          "category": "hotel",
+          "period": "semiannual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Bilt Travel"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "经 Bilt Travel 预订、至少住 2 晚的酒店可用；1–6 月、7–12 月各 $200，不结转"
+        },
+        {
+          "id": "bilt-cash",
+          "name": "Bilt Cash",
+          "nameEn": "Bilt Cash",
+          "category": "other",
+          "period": "annual",
+          "unit": "usd",
+          "amount": 200,
+          "merchants": [
+            "Bilt"
+          ],
+          "enrollmentRequired": false,
+          "conditional": false,
+          "notes": "开户时及每年 1 月 1 日发放 $200，满 12 个月当月底过期；可用于解锁房租积分等"
+        }
+      ]
+    }
+  ]
+}
