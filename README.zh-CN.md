@@ -1,5 +1,8 @@
 <h1 align="center">
-  <img src="docs/assets/cover.jpg" alt="Coupon Book for macOS">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover.jpg">
+    <img src="docs/assets/cover-animated.svg" width="100%" alt="Coupon Book macOS 版">
+  </picture>
 </h1>
 
 <p align="center">
@@ -15,6 +18,7 @@
 <p align="center">
   <a href="#下载安装">安装</a> &nbsp;·&nbsp;
   <a href="#内置卡片">全部 40 张卡</a> &nbsp;·&nbsp;
+  <a href="#常见问题">常见问题</a> &nbsp;·&nbsp;
   <a href="#开发与打包">源码编译</a> &nbsp;·&nbsp;
   <a href="README.md">English</a>
 </p>
@@ -28,7 +32,23 @@
 
 <p align="center"><sub>动画使用虚构的演示数据 · <a href="#截图">查看静态截图</a></sub></p>
 
+<p align="center">⭐ 如果 Coupon Book 帮你省下了一笔福利，点个 Star 能让更多持卡人看到它。</p>
+
 Coupon Book 是一款免费开源的 Mac 应用，内置 **40 张美国信用卡、180 项福利**。手动记下每次使用的金额，记录保存在自己的 Mac 上。无需注册账号，也无需登录网银。
+
+## 为什么需要 Coupon Book？
+
+高端卡的福利按不同周期重置，当期没用掉就作废：
+
+| 福利 | 重置周期 |
+|---|---|
+| Amex Platinum Uber Cash | 每月 $15，12 月 $35 |
+| Amex Platinum Resy | 每季度 $100 |
+| Hilton Aspire 度假村福利 | 每半年 $200 |
+| Sapphire Reserve 旅行福利 | 每个会员年 $300 |
+| Global Entry / TSA PreCheck | 每 4 年 $120 |
+
+Coupon Book 记着每项福利的重置日期，显示本期还剩多少、未来 7 天内有哪些到期，并在作废前提醒你。
 
 ## 下载安装
 
@@ -206,6 +226,23 @@ Coupon Book 是一款免费开源的 Mac 应用，内置 **40 张美国信用卡
 
 - macOS 14 或更新版本
 - Swift 6（只需 Command Line Tools：`xcode-select --install`，不需要 Xcode）
+
+## 常见问题
+
+**会连接我的银行账户吗？**
+不会。无需注册账号，也不需要登录或连接网银，每次使用都由你自己记录。
+
+**我的数据存在哪里？**
+保存在你 Mac 上的一个 JSON 文件里，位置是 `~/Library/Application Support/CouponBook`。App 唯一的网络请求是下载卡面图片。详见[数据](#数据)。
+
+**有英文界面吗？**
+目前没有，界面是简体中文。卡片和商户名称仍是英文，英文版 README 里有一份[界面术语对照](README.md#interface-glossary)，可以对照各个控件。
+
+**免费吗？**
+免费。Coupon Book 免费开源，采用 [MIT 许可](LICENSE)。
+
+**支持 Intel Mac 吗？**
+支持。1.0.0 版支持 macOS 14 及以上，Apple 芯片和 Intel 都可以运行。
 
 ## 开发与打包
 
