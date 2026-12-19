@@ -1,5 +1,8 @@
 <h1 align="center">
-  <img src="docs/assets/cover.jpg" alt="Coupon Book for macOS">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/cover.jpg">
+    <img src="docs/assets/cover-animated.svg" width="100%" alt="Coupon Book for macOS">
+  </picture>
 </h1>
 
 <p align="center">
@@ -15,6 +18,7 @@
 <p align="center">
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#supported-cards">All 40 cards</a> &nbsp;·&nbsp;
+  <a href="#faq">FAQ</a> &nbsp;·&nbsp;
   <a href="#build-from-source">Build</a> &nbsp;·&nbsp;
   <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -28,7 +32,23 @@
 
 <p align="center"><sub>Tour with sample data · <a href="#screenshots">View screenshots</a></sub></p>
 
+<p align="center">⭐ If Coupon Book saves you a credit, a star helps other cardholders find it.</p>
+
 Coupon Book is a free, open-source Mac app with **40 US credit cards and 180 benefits** built in. You log each use manually. Your records stay on your Mac, and you can get started without an account or bank login.
+
+## Why Coupon Book?
+
+Premium cards come with credits that reset on different clocks, and an unused credit is gone when its period ends:
+
+| Credit | Resets |
+|---|---|
+| Amex Platinum Uber Cash | $15/month, $35 in December |
+| Amex Platinum Resy | $100/quarter |
+| Hilton Aspire resort credit | $200/half-year |
+| Sapphire Reserve travel credit | $300 per cardmember year |
+| Global Entry / TSA PreCheck | $120 every 4 years |
+
+Coupon Book knows each reset date, shows what is left this period and what expires in the next seven days, and reminds you before it is gone.
 
 ## Install
 
@@ -176,6 +196,23 @@ If Coupon Book helped you catch a credit before it expired, consider giving the 
 | ⇧⌘E | Export data (import is in the File menu) |
 | ⌘Z | Undo |
 | ⌘, | Settings |
+
+## FAQ
+
+**Does it connect to my bank?**
+No. There is no account and no bank login or connection. You log each use yourself.
+
+**Where is my data?**
+In one JSON file on your Mac, in `~/Library/Application Support/CouponBook`. The only network requests download card art. See [Your data](#your-data).
+
+**Why is the interface in Chinese?**
+The built-in catalog comes from the Chinese-language [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/), so the interface is Simplified Chinese. Card and merchant names stay in English, and the [interface glossary](#interface-glossary) translates the controls.
+
+**Is it free?**
+Yes. Coupon Book is free and open source under the [MIT License](LICENSE).
+
+**Does it run on Intel Macs?**
+Yes. The 1.0.0 release runs on macOS 14+ on Apple silicon and Intel.
 
 ## Build from source
 
