@@ -1,57 +1,95 @@
-<div align="center">
+<h1 align="center">
+  <img src="docs/assets/cover.jpg" alt="Coupon Book for macOS">
+</h1>
 
-<img src="docs/assets/icon.png" width="128" height="128" alt="Coupon Book 图标">
+<p align="center">
+  <strong>这周有哪些信用卡福利快过期了？</strong><br>
+  在 Mac 上管理美国信用卡福利，记下每笔报销，看看哪张卡赚回了年费。
+</p>
 
-# Coupon Book
+<p align="center">
+  <a href="https://github.com/andyzengmath/coupon-book/releases/download/v1.0.0/Coupon-Book-1.0.0-macOS.zip"><img src="docs/assets/download-zh.png" width="192" alt="下载 Coupon Book 1.0.0 macOS 版（ZIP）"></a><br>
+  <sub>macOS 14 及以上 · 支持 Apple 芯片和 Intel · 简体中文界面</sub>
+</p>
 
-### 别让信用卡福利白白过期。
-
-按信用卡管理各种 “coupon book” 福利的原生 macOS App——<br>
-酒店、航空年度报销，Uber、DoorDash、Grubhub 月度额度，一个都不落下。
-
-<a href="https://github.com/andyzengmath/coupon-book/releases/latest"><img alt="下载 macOS 版 Coupon Book" src="https://img.shields.io/github/v/release/andyzengmath/coupon-book?style=for-the-badge&logo=apple&logoColor=white&label=%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88&color=1D1D1F"></a>
-
-<img alt="macOS 14 或更新版本" src="https://img.shields.io/badge/macOS-14%2B-111111?logo=apple&logoColor=white">
-<img alt="通用 App：支持 Apple 芯片和 Intel" src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-555555">
-<img alt="Swift 6 和 SwiftUI" src="https://img.shields.io/badge/Swift%206-SwiftUI-F05138?logo=swift&logoColor=white">
-<img alt="界面语言：简体中文" src="https://img.shields.io/badge/UI-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-8A6420">
-<a href="LICENSE"><img alt="MIT 许可" src="https://img.shields.io/badge/license-MIT-8A6420"></a>
-
-[English](README.md) · **简体中文**
-
-</div>
-
-<br>
+<p align="center">
+  <a href="#下载安装">安装</a> &nbsp;·&nbsp;
+  <a href="#内置卡片">全部 40 张卡</a> &nbsp;·&nbsp;
+  <a href="#开发与打包">源码编译</a> &nbsp;·&nbsp;
+  <a href="README.md">English</a>
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
-  <img alt="Coupon Book 概览：本期可用 $2,505.10、7 天内到期 $90，一排按剩余金额排序的卡面，以及需要登记的福利" src="docs/assets/hero-light.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/hero-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/tour-dark.gif">
+  <img src="docs/assets/tour-light.gif" alt="从概览中看到 7 天内有 $90 福利到期，点开 Sapphire Reserve 查看逐月使用记录，再到年度统计比较 6 张卡的回本情况。">
 </picture>
 
-<p align="center"><sub>截图使用虚构的演示数据，会随 GitHub 的浅色 / 深色主题切换。</sub></p>
+<p align="center"><sub>动画使用虚构的演示数据 · <a href="#截图">查看静态截图</a></sub></p>
 
-一个原生 macOS App，按信用卡管理各种 “coupon book” 福利：酒店、航空等年度报销，Uber、Grubhub、DoorDash 等月度额度，以及按季度、半年、会员年、几年一次（如 Global Entry / TSA PreCheck）重置的福利。记录每期用了多少、还剩多少、哪天到期，到期前发通知提醒。
-
-内置福利目录收录 **40 张卡、180 项福利**，整理自[北美信用卡指南](https://www.uscreditcardguide.com/)和各发卡行官网，截至 **2026-12-06**。
+Coupon Book 是一款免费开源的 Mac 应用，内置 **40 张美国信用卡、180 项福利**。手动记下每次使用的金额，记录保存在自己的 Mac 上。无需注册账号，也无需登录网银。
 
 ## 下载安装
 
-1. 从[最新 Release](https://github.com/andyzengmath/coupon-book/releases/latest) 下载 **Coupon-Book-1.0.0-macOS.zip**。
-2. 解压，把 **Coupon Book** 拖进“应用程序”文件夹。
-3. 打开 App。Coupon Book 免费开源，但没有经过 Apple 公证，第一次打开时 macOS 会提示无法验证。关掉提示，打开“系统设置 › 隐私与安全性”，在关于 Coupon Book 的提示旁点“仍要打开”。
-
-   也可以在终端里运行：`xattr -dr com.apple.quarantine "/Applications/Coupon Book.app"`
-
-需要 macOS 14 Sonoma 或更新版本，支持 Apple 芯片和 Intel。想自己编译，见下文“开发与打包”。
+1. 下载 [Coupon Book 1.0.0 macOS 版](https://github.com/andyzengmath/coupon-book/releases/download/v1.0.0/Coupon-Book-1.0.0-macOS.zip)，也可以查看[最新版本](https://github.com/andyzengmath/coupon-book/releases/latest)。
+2. 解压后把 **Coupon Book** 拖进“应用程序”文件夹。
+3. 打开 App。发布版采用 ad hoc 签名，尚未经过 Apple 公证。如果 macOS 提示无法验证，请关闭提示，前往“系统设置 → 隐私与安全性”，在 Coupon Book 旁点“仍要打开”。
 
 ## 第一次使用
 
-1. 按 ⌘N，从福利目录搜索你的卡（英文名、中文名或发卡行都可以），勾选要跟踪的福利。
-2. 有“每会员年”福利的卡（如 CSR 的 $300 旅行报销）请填写**开卡日期**；不填时按自然年（1 月 1 日）重置。
-3. 用了某项福利就点“记录…”填金额，或点“用完”把本期剩余额度一次记满。
-4. 第一次打开时系统会询问是否允许通知，选“允许”即可收到到期提醒。
+1. 按 **⌘N**，用英文名、中文名或发卡行搜索卡片，勾选想跟踪的福利。
+2. 如果福利按开卡周年重置，请填好**开卡日期**。留空时，App 会按自然年在 1 月 1 日重置。
+3. 点“**记录…**”填入已用金额。例如每月 $15 的额度用了 $6，本月就还剩 $9。点“**用完**”可以一次记下本期全部剩余额度。
+4. 允许发送通知，默认会在到期前 3 天的上午 9 点收到提醒。
+
+## 截图
+
+### 哪些福利快到期了？
+
+概览按剩余额度排列卡片，列出需要登记的福利和 7 天内到期的额度。点开菜单栏图标，就能把刚用掉的福利标为“用完”。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/menubar-dark.png">
+    <img width="400" alt="菜单栏列出 Uber Cash、DoorDash 等福利的余额、剩余天数和用完按钮。" src="docs/assets/menubar-light.png">
+  </picture>
+</p>
+
+<details>
+<summary><b>查看完整概览</b></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
+  <img alt="概览按本期剩余金额排列 6 张卡，另列出需要登记和即将到期的福利。" src="docs/assets/hero-light.png">
+</picture>
+
+可以提前 1–30 天提醒，也可以在最后一天再提醒一次。App 只提醒还有余额的福利，把同一天的提醒合并成一条通知。
+
+</details>
+
+### 这个月的券用过了吗？
+
+每项福利都有一排格子，实心表示用完，金色表示用了部分额度，红色表示错过。点格子就能补记当月、当季或当半年的使用情况。比如下图中，11 月的两张 DoorDash 非餐厅券还有一张没用。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/card-dark.png">
+  <img alt="Sapphire Reserve 卡片详情，11 月的两张 DoorDash 非餐厅券已使用一张。" src="docs/assets/card-light.png">
+</picture>
+
+### 年费赚回来了吗？
+
+演示中的 6 张卡共用了 **$5,198.35** 的福利，扣除 **$3,010** 年费后，净值为 **$2,188.35**。切换年份，可以对比各张卡的回本情况，也可以按月份和类别查看使用记录。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/stats-dark.png">
+  <img alt="年度统计汇总净值和错过的额度，并按卡片、月份、类别展示福利使用情况。" src="docs/assets/stats-light.png">
+</picture>
 
 ## 功能
+
+<details>
+<summary><b>展开全部功能和福利周期</b></summary>
 
 | 位置 | 功能 |
 |---|---|
@@ -71,30 +109,7 @@
 
 同一周期内发成几张独立券的福利会拆成几项，分别记录。例如 CSR 每月 2 张 $10 DoorDash 非餐厅券是“DoorDash 非餐厅优惠 #1”“#2”两项；美联航 Quest 每月的 Instacart 是 $10 和 $5 两张券。按季度、半年发放的额度（如希尔顿度假村 $200/半年）本身就是一期一份，不需要拆。
 
-### 截图
-
-**卡片详情**：每项福利一排月份格子——用完是实心、部分使用是金色、错过是红色，点格子即可记录那一期。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/card-dark.png">
-  <img alt="卡片详情：卡面、当年价值，以及每项月度福利的月份格子" src="docs/assets/card-light.png">
-</picture>
-
-**年度统计**：福利面值、已使用、错过、年费、净值和回本率，按卡片、按月份、按类别查看。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/stats-dark.png">
-  <img alt="年度统计：各项汇总、各卡福利面值与已使用、每月使用和按类别" src="docs/assets/stats-light.png">
-</picture>
-
-**菜单栏**：本期可用和最快到期的福利，一键“用完”。
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/menubar-dark.png">
-    <img width="400" alt="菜单栏面板：本期可用和最快到期的福利" src="docs/assets/menubar-light.png">
-  </picture>
-</p>
+</details>
 
 ### 卡面
 
@@ -126,6 +141,11 @@
 | ⌘, | 设置 |
 
 ## 内置卡片
+
+目录收录 American Express、Chase、Citi、Capital One、Bank of America、U.S. Bank 和 Bilt 的 40 张卡、180 项福利。数据整理自发卡行官网和[北美信用卡指南](https://www.uscreditcardguide.com/)，截至 **2026 年 12 月 6 日**。你也可以添加自己的卡片和福利。
+
+<details>
+<summary><b>查看全部 40 张卡和主要福利</b></summary>
 
 | 发卡行 | 卡片 | 年费 | 福利数 | 部分福利 |
 |---|---|---:|---:|---|
@@ -173,6 +193,14 @@
 不少卡都有 Global Entry / TSA PreCheck $120/4 年，表中省略。福利数为 0 的是纯返现 / 积分卡，没有报销类福利，收录它们是为了能把卡加进来记录年费和备注。完整内容在 App 的“添加卡片”里，或见 `Sources/CouponBookCore/Resources/catalog.json`。
 
 > 福利条款经常变化，App 里的信息仅供参考，**以发卡行条款为准**。每张卡都有“在北美信用卡指南中打开”，方便核对最新信息。
+
+</details>
+
+## 参与项目
+
+发现遗漏的福利或变更的重置日期？欢迎[提交 Issue](https://github.com/andyzengmath/coupon-book/issues/new)，写明卡名并附上发卡行的条款链接。
+
+如果 Coupon Book 帮你在过期前用上了一笔福利，欢迎在 GitHub 上给项目点一颗 **Star**。
 
 ## 环境要求
 

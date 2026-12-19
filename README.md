@@ -1,104 +1,100 @@
-<div align="center">
+<h1 align="center">
+  <img src="docs/assets/cover.jpg" alt="Coupon Book for macOS">
+</h1>
 
-<img src="docs/assets/icon.png" width="128" height="128" alt="Coupon Book app icon">
+<p align="center">
+  <strong>Which card perks expire this week?</strong><br>
+  Track US credit card benefits on your Mac and see which cards earn back their annual fee.
+</p>
 
-# Coupon Book
+<p align="center">
+  <a href="https://github.com/andyzengmath/coupon-book/releases/download/v1.0.0/Coupon-Book-1.0.0-macOS.zip"><img src="docs/assets/download-en.png" width="232" alt="Download Coupon Book 1.0.0 for macOS (ZIP)"></a><br>
+  <sub>macOS 14+ · Apple silicon &amp; Intel · Simplified Chinese UI</sub>
+</p>
 
-### Never let a credit-card credit expire unused.
-
-A native macOS app for the “coupon book” that comes with premium US credit cards —<br>
-hotel and airline credits, monthly Uber, DoorDash and Grubhub credits, and everything in between.
-
-<a href="https://github.com/andyzengmath/coupon-book/releases/latest"><img alt="Download Coupon Book for macOS" src="https://img.shields.io/github/v/release/andyzengmath/coupon-book?style=for-the-badge&logo=apple&logoColor=white&label=Download%20for%20macOS&color=1D1D1F"></a>
-
-<img alt="macOS 14 or later" src="https://img.shields.io/badge/macOS-14%2B-111111?logo=apple&logoColor=white">
-<img alt="Universal app for Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-555555">
-<img alt="Swift 6 and SwiftUI" src="https://img.shields.io/badge/Swift%206-SwiftUI-F05138?logo=swift&logoColor=white">
-<img alt="Interface language: Simplified Chinese" src="https://img.shields.io/badge/UI-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-8A6420">
-<a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-8A6420"></a>
-
-**English** · [简体中文](README.zh-CN.md)
-
-</div>
-
-<br>
+<p align="center">
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#supported-cards">All 40 cards</a> &nbsp;·&nbsp;
+  <a href="#build-from-source">Build</a> &nbsp;·&nbsp;
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
-  <img alt="The Coupon Book dashboard: $2,505.10 available this period, $90 expiring within 7 days, a row of cards sorted by the money left on them, and the credits that still need enrollment" src="docs/assets/hero-light.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/hero-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/tour-dark.gif">
+  <img src="docs/assets/tour-light.gif" alt="Coupon Book shows $90 expiring in the next seven days, opens a Sapphire Reserve monthly credit history, then compares credits used across six cards.">
 </picture>
 
-<p align="center"><sub>Screenshots use made-up demo data. The app follows your Mac’s light or dark appearance, and so do these screenshots.</sub></p>
+<p align="center"><sub>Tour with sample data · <a href="#screenshots">View screenshots</a></sub></p>
 
-## Why Coupon Book?
+Coupon Book is a free, open-source Mac app with **40 US credit cards and 180 benefits** built in. You log each use manually. Your records stay on your Mac, and you can get started without an account or bank login.
 
-Premium cards only pay for themselves if you actually use their credits, and every credit runs on its own clock:
+## Install
 
-| Credit | Resets |
-|---|---|
-| $15 Uber Cash (Amex Platinum) | every month, $35 in December |
-| $100 Resy (Amex Platinum) | every quarter |
-| $200 Hilton resort credit (Hilton Aspire) | every six months |
-| $300 travel credit (Chase Sapphire Reserve) | every year on your card anniversary |
-| $120 Global Entry / TSA PreCheck | every four years |
+1. Download [Coupon Book 1.0.0 for macOS](https://github.com/andyzengmath/coupon-book/releases/download/v1.0.0/Coupon-Book-1.0.0-macOS.zip) or check the [latest release](https://github.com/andyzengmath/coupon-book/releases/latest).
+2. Unzip the download and drag **Coupon Book** to **Applications**.
+3. Open the app. The release uses an ad hoc signature and lacks Apple notarization. If macOS displays a verification warning, dismiss it, then go to **System Settings → Privacy & Security** and choose **Open Anyway** next to Coupon Book.
 
-Miss a month and that money is gone. Coupon Book keeps every credit in one place, shows what’s left right now and what expires this week, reminds you before money disappears, and tells you whether each card earned back its annual fee.
+### Track your first credit
 
-> [!NOTE]
-> The interface is in **Simplified Chinese**: the built-in catalog comes from the Chinese-language [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/). Card and merchant names stay in English, and a [glossary](#interface-glossary) below translates the labels you’ll use most.
+1. Press **⌘N** and search by card name or issuer. Select the benefits you want to track.
+2. Enter the **open date** (开卡日期) for benefits that reset on your card anniversary. If you skip this step, Coupon Book uses January 1.
+3. Click **记录…** to log a partial amount or **用完** to mark the remaining balance as used. For example, logging $6 of a $15 monthly credit leaves $9 for the rest of the month.
+4. Allow notifications to get a reminder before a credit expires. The default is three days in advance at 9 a.m.
 
-## Features
+The app uses Simplified Chinese. The [interface glossary](#interface-glossary) translates the most common controls.
 
-### Everything that’s left, at a glance
+## Screenshots
 
-- **Available this period** in big type, with how much **expires within 7 days**
-- **This year so far**: credits used against their face value, and how much of your annual fees they have paid back
-- Your cards **ranked by the money still on them** — click one to open it
-- Credits grouped into *needs enrollment*, *expiring soon*, monthly, quarterly, semiannual and yearly, each with one-click **用完** (use all) and **记录…** (record)
+### What can I still use?
 
-### A punch card for every credit
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/card-dark.png">
-  <img alt="Card details for a Chase Sapphire Reserve: the card face, this year’s value, and a month-by-month punch grid for each monthly DoorDash and Lyft credit" src="docs/assets/card-light.png">
-</picture>
-
-- One cell per month, quarter or half-year: filled when used, gold when partly used, red when missed — click a cell to record a use for that period
-- A year-by-year usage history you can edit, delete and undo
-- Each card’s value for the year: face value, used, missed, annual fee and net value
-
-### Did the annual fee pay for itself?
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/stats-dark.png">
-  <img alt="Yearly statistics: face value, used, missed, fees and net value, with bars comparing each card’s credits to what was used, usage by month and a breakdown by category" src="docs/assets/stats-light.png">
-</picture>
-
-- Face value, used, missed, fees, net value and payback for any year
-- Per-card bars, usage by month, and a breakdown by category: hotel, airline, travel, dining, delivery, rideshare, entertainment, shopping, fitness and memberships
-
-### Reminders and a menu bar panel
+The dashboard ranks your cards by remaining value, flags credits that need enrollment and shows what expires in the next seven days. The menu bar lets you mark a credit as used without opening the main window.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/menubar-dark.png">
-    <img width="400" alt="The menu bar panel: what is available now, the credits that expire first, each with a one-click use-all button" src="docs/assets/menubar-light.png">
+    <img width="400" alt="Menu bar showing upcoming deadlines for Uber Cash, DoorDash and other credits, with a Use all button for each." src="docs/assets/menubar-light.png">
   </picture>
 </p>
 
-- Notifications 1–30 days before a credit expires (3 days at 9:00 by default), plus an optional last-day reminder — only for credits that still have a balance, combined into one notification per day
-- A menu bar panel with what’s available and the credits that expire first, each one click from **用完**
+<details>
+<summary><b>View the full dashboard</b></summary>
 
-### A built-in catalog: 40 cards, 180 credits
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.png">
+  <img alt="Six cards ranked by available balance, followed by credits that require enrollment and credits expiring soon." src="docs/assets/hero-light.png">
+</picture>
 
-- American Express, Chase, Citi, Capital One, Bank of America, U.S. Bank and Bilt, compiled from [US Credit Card Guide](https://www.uscreditcardguide.com/) and the issuers’ websites, current as of **December 6, 2026**
-- Search by English name, Chinese name or issuer, then tick the credits you want to track
-- Every schedule: monthly, quarterly, semiannual, calendar year, cardmember year (from your open date), every *N* years and one-time, with month-by-month amounts such as $35 of Uber Cash in December
-- Vouchers that arrive separately are tracked separately, like the two $10 DoorDash promos each month on Sapphire Reserve
-- Free nights, companion certificates and other perks are counted, not priced
-- Official card art for every catalog card, a choice of designs when a card has several, your own photo, or a plain color
-- Custom cards and custom credits for anything the catalog doesn’t cover
-- Each launch brings catalog updates to your cards, while your edits, usage, enrollment and notes stay exactly as you left them
+Set reminders 1–30 days ahead and add an optional last-day alert. Coupon Book combines all credits due for a reminder that day into one notification and skips those you’ve used up.
+
+</details>
+
+### Did I use this month’s credit?
+
+Each row is a punch card for one benefit. Select a month, quarter or half-year to record a use. Gold marks partial use, red marks a missed credit, and a solid cell marks a fully used credit. You can edit, delete or undo entries in the card’s history.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/card-dark.png">
+  <img alt="Monthly grid on Sapphire Reserve showing one of two DoorDash vouchers already used in November." src="docs/assets/card-light.png">
+</picture>
+
+### Did the credits cover the annual fee?
+
+In this example, the six cards have **$5,198.35** in recorded credits and **$3,010** in fees, leaving **$2,188.35** in net value. Pick a year to compare cards, see missed credits and explore usage by month and category.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/stats-dark.png">
+  <img alt="Yearly statistics showing $2,188.35 in net value, a comparison by card, monthly totals and a breakdown by benefit category." src="docs/assets/stats-light.png">
+</picture>
+
+## Supported cards
+
+The bundled catalog covers American Express, Chase, Citi, Capital One, Bank of America, U.S. Bank and Bilt. It includes **40 cards and 180 benefits** as of **December 6, 2026**, compiled from issuer websites and [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/).
+
+- **Different reset dates.** Track monthly, quarterly, semiannual, calendar-year, cardmember-year, multi-year and one-time benefits. Amounts can vary by month.
+- **Separate vouchers.** Use one $10 DoorDash voucher on Sapphire Reserve and the other stays available. Free nights and companion certificates are counted in their own units.
+- **Custom cards and benefits.** Search in English or Chinese, choose a card design, import a picture or use a solid color. Add your own cards and credits or edit the built-in ones.
 
 <details>
 <summary><b>All 40 cards in the catalog</b></summary>
@@ -151,30 +147,13 @@ Miss a month and that money is gone. Coupon Book keeps every credit in one place
 
 </details>
 
-### Yours, on your Mac
+## Help improve Coupon Book
 
-- Everything lives in one JSON file on your Mac — no account, no cloud, no tracking. The only network requests download card art.
-- Automatic backup, recovery from a damaged file, import and export, and undo for every change to cards, credits and usage
-- Light and dark appearance, keyboard shortcuts, and text colors with at least 4.5:1 contrast in both
+Missing a benefit or found a new reset date? [Open an issue](https://github.com/andyzengmath/coupon-book/issues/new) with the card name and a link to the issuer’s terms.
 
-## Install
+If Coupon Book helped you catch a credit before it expired, consider giving the project a **star** on GitHub.
 
-1. Download **Coupon-Book-1.0.0-macOS.zip** from the [latest release](https://github.com/andyzengmath/coupon-book/releases/latest).
-2. Unzip it and drag **Coupon Book** into your **Applications** folder.
-3. Open it. Coupon Book is free and open source but not notarized by Apple, so the first time macOS warns that it can’t verify the app. Close the warning, open **System Settings → Privacy & Security**, and click **Open Anyway** next to the message about Coupon Book.
-
-   Or, in Terminal: `xattr -dr com.apple.quarantine "/Applications/Coupon Book.app"`
-
-Requires macOS 14 Sonoma or later, on Apple silicon or Intel.
-
-## Getting started
-
-1. Press **⌘N** and search the catalog for your card. Tick the credits you want to track.
-2. For cards with cardmember-year credits, like the $300 travel credit on Sapphire Reserve, enter the card’s **open date** (开卡日期). Without it those credits reset on January 1.
-3. Used a credit? Click **记录…** and enter the amount, or **用完** to record the whole remaining balance for this period. You can also click a cell in a card’s punch grid.
-4. Allow notifications when macOS asks, to get reminders before credits expire.
-
-### Interface glossary
+## Interface glossary
 
 | Label | Meaning | | Label | Meaning |
 |---|---|---|---|---|
@@ -214,14 +193,19 @@ scripts/build-app.sh --universal --zip    # Apple silicon + Intel build, plus th
 
 ## Your data
 
+Coupon Book saves your cards, usage and settings in a local JSON file. The app downloads card images on demand. You can undo changes to cards, benefits and usage with **⌘Z**.
+
 | Path | Contents |
 |---|---|
 | `~/Library/Application Support/CouponBook/data.json` | All cards, credits, usage and settings, created on your first change |
 | `data.json.bak` | The previous version, refreshed on every save |
-| `CardArt/` | Downloaded card art (safe to delete; it downloads again) and pictures you imported |
+| `CardArt/Cache/` | Downloaded card images, which the app can fetch again |
+| `CardArt/Custom/` | Pictures you imported |
 | `catalog.json` *(optional)* | Replaces the built-in catalog — see below |
 
-Export writes the same JSON format, handy for backups or moving to another Mac. If the data file is damaged, it is moved aside and the backup is restored automatically. To try things out without touching your data, point the app at another folder:
+Export saves your records as JSON. To move custom card images to another Mac too, copy the entire data folder. If the data file is damaged, Coupon Book moves it aside and restores the backup automatically.
+
+To try the app with a separate set of records, point it at another folder.
 
 ```bash
 open --env COUPONBOOK_DATA_DIR=/tmp/couponbook-test "/Applications/Coupon Book.app"
