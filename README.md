@@ -40,7 +40,7 @@ Coupon Book is a free, open-source Mac app with **40 US credit cards and 180 ben
 
 Premium cards come with credits that reset on different clocks, and an unused credit is gone when its period ends:
 
-| Credit | Resets |
+| Credit | Amount and reset |
 |---|---|
 | Amex Platinum Uber Cash | $15/month, $35 in December |
 | Amex Platinum Resy | $100/quarter |
@@ -48,7 +48,7 @@ Premium cards come with credits that reset on different clocks, and an unused cr
 | Sapphire Reserve travel credit | $300 per cardmember year |
 | Global Entry / TSA PreCheck | $120 every 4 years |
 
-Coupon Book knows each reset date, shows what is left this period and what expires in the next seven days, and reminds you before it is gone.
+Coupon Book tracks each reset date, shows what is left this period and what expires in the next seven days, and reminds you before it is gone.
 
 ## Install
 
@@ -199,19 +199,19 @@ If Coupon Book helped you catch a credit before it expired, consider giving the 
 
 ## FAQ
 
-**Does it connect to my bank?**
+**Does it connect to my bank?**<br>
 No. There is no account and no bank login or connection. You log each use yourself.
 
-**Where is my data?**
+**Where is my data?**<br>
 In one JSON file on your Mac, in `~/Library/Application Support/CouponBook`. The only network requests download card art. See [Your data](#your-data).
 
-**Why is the interface in Chinese?**
-The built-in catalog comes from the Chinese-language [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/), so the interface is Simplified Chinese. Card and merchant names stay in English, and the [interface glossary](#interface-glossary) translates the controls.
+**Why is the interface in Chinese?**<br>
+There's no English interface. The built-in catalog is compiled largely from the Chinese-language [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/), and its notes are in Chinese. Card and merchant names stay in English, and the [interface glossary](#interface-glossary) translates the controls.
 
-**Is it free?**
+**Is it free?**<br>
 Yes. Coupon Book is free and open source under the [MIT License](LICENSE).
 
-**Does it run on Intel Macs?**
+**Does it run on Intel Macs?**<br>
 Yes. The 1.0.0 release runs on macOS 14+ on Apple silicon and Intel.
 
 ## Build from source
