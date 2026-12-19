@@ -235,6 +235,9 @@ Coupon Book 记着每项福利的重置日期，显示本期还剩多少、未�
 **我的数据存在哪里？**<br>
 保存在你 Mac 上的一个 JSON 文件里，位置是 `~/Library/Application Support/CouponBook`。App 唯一的网络请求是下载卡面图片。详见[数据](#数据)。
 
+**macOS 提示无法验证这个 App，怎么办？**<br>
+发布版采用 ad hoc 签名，没有经过 Apple 公证，所以 macOS 无法验证开发者。关闭提示后，前往“系统设置 → 隐私与安全性”，在 Coupon Book 旁点“仍要打开”。全部源码都在这个仓库里，也可以[自己编译](#开发与打包)。
+
 **有英文界面吗？**<br>
 目前没有，界面是简体中文。卡片和商户名称保留英文，各个控件的含义可以查看英文版 README 里的[界面术语对照](README.md#interface-glossary)。
 

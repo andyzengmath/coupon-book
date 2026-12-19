@@ -205,6 +205,9 @@ No. There is no account and no bank login or connection. You log each use yourse
 **Where is my data?**<br>
 In one JSON file on your Mac, in `~/Library/Application Support/CouponBook`. The only network requests download card art. See [Your data](#your-data).
 
+**Why does macOS warn that it can't verify the app?**<br>
+The release has an ad hoc signature and isn't notarized by Apple, so macOS can't verify who made it. Dismiss the warning, then go to **System Settings → Privacy & Security** and choose **Open Anyway** next to Coupon Book. All of the source is in this repository, and you can [build the app yourself](#build-from-source).
+
 **Why is the interface in Chinese?**<br>
 There's no English interface. The built-in catalog is compiled largely from the Chinese-language [US Credit Card Guide (北美信用卡指南)](https://www.uscreditcardguide.com/), and its notes are in Chinese. Card and merchant names stay in English, and the [interface glossary](#interface-glossary) translates the controls.
 
